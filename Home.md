@@ -14,7 +14,7 @@ I have no idea
 * DK ( Denmark / Danemark / Dänemark )
 * DE ( Germany / Allemagne / Deutschland )
 * EE ( Estonia / Estonie / Estland )
-* IE ( Ireland / Irlande / Irland )
+* [IE](IE) ( Ireland / Irlande / Irland )
 * EL ( Greece / Grèce / Griechenland )
 * ES ( Spain / Espagne / Spanien )
 * FR ( France / France / Frankreich )
