@@ -55,3 +55,4 @@ E.g. Payment Issuing, acquiring, transfer. KYC, FX, direct debit ...
 * [European Fintech Alliance](https://www.fintech-alliance.eu/)
 * [European Government Fintech Home](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/fintech_en)
 * [The Fintech 50](https://thefintech50.com/)
+* [Future of European Fintech](https://www.futureofeuropeanfintech.com)
