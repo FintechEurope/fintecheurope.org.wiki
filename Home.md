@@ -44,3 +44,7 @@ List of Fintech organisations, events and information in each country:
 List of Fintech capabilities
 E.g. Payment Issuing, acquiring, transfer. KYC, FX, direct debit ...
 * TODO
+
+## References
+
+* [European Fintech Alliance)(https://www.fintech-alliance.eu/)
