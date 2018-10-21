@@ -2,9 +2,13 @@
 
 FintechEurope is an open, not-for-profit initiative. The aim is to support the creation of new Fintech businesses and accelerate the growth of existing companies.
 
-# How does it work
+## How does it work
 
 I have no idea.
+
+## About FintechEurope
+
+It is currently a personal project be me, Dave Anderson. In time, I hope to transition ownership from me as an individual to an open not-for-profit organisation.
 
 ## Countries
 
