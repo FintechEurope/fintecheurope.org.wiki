@@ -4,9 +4,11 @@ FintechEurope is an open, not-for-profit initiative. The aim is to support the c
 
 # How does it work
 
-I have no idea
+I have no idea.
 
 ## Countries
+
+List of Fintech organisations, events and information in each country:
 
 * BE ( Belgium / Belgique / Belgien )
 * BG ( Bulgaria / Bulgarie / Bulgarien )
@@ -38,3 +40,7 @@ I have no idea
 * UK ( United Kingdom / Royaume-Uni / Vereinigtes 
 
 ## Capabilities
+
+List of Fintech capabilities
+E.g. Payment Issuing, acquiring, transfer. KYC, FX, direct debit ...
+* TODO
