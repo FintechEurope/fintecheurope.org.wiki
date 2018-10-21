@@ -47,4 +47,4 @@ E.g. Payment Issuing, acquiring, transfer. KYC, FX, direct debit ...
 
 ## References
 
-* [European Fintech Alliance)(https://www.fintech-alliance.eu/)
+* [European Fintech Alliance](https://www.fintech-alliance.eu/)
